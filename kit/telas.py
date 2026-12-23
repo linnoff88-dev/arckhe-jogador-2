@@ -149,7 +149,7 @@ def conectado(t, d):                                 # U06: a última tela respo
 def fecho(t, d):                                     # U07
     i = fundo(t); luz(i, MX - 62, 300, t, 1, .72); luz(i, MX + 62, 300, t + .8, 1, .72)
     texto(i, "Neste Natal,", MX, 530, 92, alfa=rampa(t, .3, .9)); texto(i, "seja o Jogador 2 de alguém.", MX, 665, 124, OURO, alfa=rampa(t, .9, 1.6), halo=.7)
-    texto(i, "um filme do inema.club", MX, 910, 50, CINZA, alfa=rampa(t, 2.2, 2.9), halo=.2); i *= 1 - rampa(t, d - .8, d); return i
+    texto(i, "um filme do arckhe", MX, 910, 50, CINZA, alfa=rampa(t, 2.2, 2.9), halo=.2); i *= 1 - rampa(t, d - .8, d); return i
 
 
 TELAS = {"U01": aguarda, "U02": convite, "U03": todos, "U04": noventa, "U05": juntos, "U06": conectado, "U07": fecho}

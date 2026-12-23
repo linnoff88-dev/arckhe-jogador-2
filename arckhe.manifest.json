@@ -1,0 +1,42 @@
+{
+ "schema": "arckhe/v1",
+ "repo": "arckhe-jogador-2",
+ "nucleo": "N2",
+ "pilar": "",
+ "camada": "projeto",
+ "ponto_entrada": "",
+ "entry_point_curatorado": false,
+ "capacidades": [
+  "curso",
+  "guia-trilingue"
+ ],
+ "dependencias": [],
+ "irmaos_recomendados": [
+  "arckhe-10-criative-astra63",
+  "arckhe-agi-newprof",
+  "arckhe-ai-filmaking-p1"
+ ],
+ "evidencias": {
+  "capa": true,
+  "favicon": true,
+  "index_raiz": true,
+  "guia_bytes": 100495,
+  "rota_conteudo": "guia/es/index.html",
+  "guia_en": true,
+  "guia_es": true,
+  "testes": false,
+  "codigo": false,
+  "readme_generico": false
+ },
+ "rubrica": {
+  "conteudo": 20,
+  "descoberta": 20,
+  "executabilidade": 8,
+  "navegacao": 20,
+  "conectividade": 0,
+  "total": 68
+ },
+ "origem": "reconciliado-2026-12-23",
+ "fonte_unica": "NUCLEOS.md + _49_nucleos_map.json",
+ "nucleo_titulo": "Produção de vídeo — fábricas, motores e pipelines"
+}

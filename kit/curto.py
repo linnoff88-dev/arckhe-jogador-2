@@ -58,7 +58,7 @@ def fecho(t, d, **k):
     i = T.fundo(t); T.luz(i, C - 70, 480, t, 1, .9); T.luz(i, C + 70, 480, t + .8, 1, .9)
     T.texto(i, "Quem é o seu", C, 800, 128, alfa=T.rampa(t, .1, .5)); T.texto(i, "Jogador 2?", C, 970, 206, OURO, alfa=T.rampa(t, .4, .9), halo=.8)
     T.texto(i, "Filme completo aqui no canal.", C, 1200, 72, CREME, alfa=T.rampa(t, 1.3, 1.8), halo=.2)
-    T.texto(i, "O guia e o kit para fazer o seu", C, 1330, 62, CINZA, alfa=T.rampa(t, 1.8, 2.3), halo=.1); T.texto(i, "estão grátis no inema.club", C, 1410, 62, CINZA, alfa=T.rampa(t, 1.8, 2.3), halo=.1); return i
+    T.texto(i, "O guia e o kit para fazer o seu", C, 1330, 62, CINZA, alfa=T.rampa(t, 1.8, 2.3), halo=.1); T.texto(i, "estão grátis no arckhe", C, 1410, 62, CINZA, alfa=T.rampa(t, 1.8, 2.3), halo=.1); return i
 
 
 TELAS = {"U02": convite, "U03": todos, "U04": noventa, "U05": juntos, "U06": conectado, "U07": fecho}

@@ -7,9 +7,9 @@ Fecho: "Neste Natal, seja o Jogador 2 de alguém." Três versões da mesma noite
 
 | Filme | Olhar | Música | Clipes | Canal |
 |---|---|---|---|---|
-| Jogador Dois | o menino | balada orquestral, voz feminina, coral infantil | Magnific (MiniMax H3, 2K; cena 8 no Seedance 2.6 Pro) | INEMA FTD |
-| Noventa Metros | o pai | violão, voz masculina, coro de soldados | Agnes (agnes-video-2.5-flash, 720p) | INEMA TDS |
-| Oito Bilhões de Luzes | o mundo | orquestra, coral, órgão | Magnific (MiniMax H3, 2K; cena 8 no Seedance 2.6 Pro) | INEMA LOOPY |
+| Jogador Dois | o menino | balada orquestral, voz feminina, coral infantil | Magnific (MiniMax H3, 2K; cena 8 no Seedance 2.6 Pro) | ARCKHÉ AI FTD |
+| Noventa Metros | o pai | violão, voz masculina, coro de soldados | Agnes (agnes-video-2.5-flash, 720p) | ARCKHÉ AI |
+| Oito Bilhões de Luzes | o mundo | orquestra, coral, órgão | Magnific (MiniMax H3, 2K; cena 8 no Seedance 2.6 Pro) | ARCKHÉ AI LOOPY |
 
 ## Como foi feito (22/12/2026, começou 07:00)
 1. Roteiro em cenas (roteiro/ROTEIRO.md): 22 cenas filmadas + 7 telas do jogo. 2. Três músicas no Suno (V6.1, pela Kie), letra nossa, 98 s pedidos.

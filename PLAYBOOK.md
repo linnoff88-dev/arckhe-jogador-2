@@ -1,6 +1,6 @@
 # PLAYBOOK: da pasta vazia ao seu filme pronto
 
-Guia (o que é, com imagens): https://inematds.github.io/jogador-2/guia/ · Manual técnico: [README.md](README.md)
+Guia (o que é, com imagens): https://linnoff88-dev.github.io/arckhe-jogador-2/guia/ · Manual técnico: [README.md](README.md)
 
 ## 1. O que você vai construir
 
@@ -65,7 +65,7 @@ Quem faz: 🧠 você, com a IA · ⚙️ script · 🤖 IA geradora (gasta cota 
 ### Passo 1. Baixar o kit e preparar o Python (⚙️) ✅
 
 ```bash
-git clone https://github.com/inematds/jogador-2.git && cd jogador-2
+git clone https://github.com/linnoff88-dev/arckhe-jogador-2.git && cd jogador-2
 python3 -m venv .venv && . .venv/bin/activate
 pip install numpy opencv-python-headless pillow
 export JOGADOR2_SAIDA=$PWD/output
@@ -276,12 +276,12 @@ esse nome no campo `musica` do corte, por exemplo `pai/pai-2.mp3`.
 ### Passo 9. Medir o segundo de cada verso (⚙️)
 
 Use um transcritor que grave `words.json`, uma lista de `{"word", "start", "end"}`. Usamos o
-[inemavox](https://github.com/inematds/inemavox), que é outro projeto, com ambiente Python próprio (pasta `venv`, a partir do
+[inemavox](https://github.com/linnoff88-dev/inemavox), que é outro projeto, com ambiente Python próprio (pasta `venv`, a partir do
 `requirements.txt` dele). Peça à sua IA para instalar e testar: essa instalação não foi repetida para este manual, e qualquer
 transcritor que dê o tempo por palavra serve. Com ele pronto, abra um segundo terminal na pasta do inemavox. Troque `/caminho` pela pasta onde o `jogador-2` está:
 
 ```bash
-venv/bin/python transcrever_v1.py --in /caminho/jogador-2/output/musica/pai/pai-2.mp3 --outdir /caminho/jogador-2/output/musica/pai/versos --src pt --whisper-model large-v3 --words
+venv/bin/python transcrever_v1.py --in /caminho/arckhe-jogador-2/output/musica/pai/pai-2.mp3 --outdir /caminho/arckhe-jogador-2/output/musica/pai/versos --src pt --whisper-model large-v3 --words
 ```
 
 De volta ao terminal do `jogador-2`:

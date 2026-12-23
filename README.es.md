@@ -1,6 +1,6 @@
 # Jogador 2
 
-[![Jogador 2: dirige tu película navideña con IA](guia/assets/banner-es.jpg)](https://inematds.github.io/jogador-2/guia/es/)
+[![Jogador 2: dirige tu película navideña con IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jogador-2/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ y cuentas en los generadores de video y música.
 
 ## 📖 Guía de uso
 
-Guía completa, con imágenes de cada etapa y una comparación de los generadores en **https://inematds.github.io/jogador-2/guia/es/**
+Guía completa, con imágenes de cada etapa y una comparación de los generadores en **https://linnoff88-dev.github.io/arckhe-jogador-2/guia/es/**
 
 - Construye desde cero, de la carpeta vacía a la película en [PLAYBOOK.es.md](PLAYBOOK.es.md)
 - El guion de nuestra película en [roteiro/ROTEIRO.md](roteiro/ROTEIRO.md) (en portugués)
@@ -25,7 +25,7 @@ Guía completa, con imágenes de cada etapa y una comparación de los generadore
 Abre Claude Code o Codex en una carpeta tuya y pega el texto. Solo tienes que completar tu historia.
 
 ```text
-Lee el README, el PLAYBOOK y la carpeta roteiro del repositorio https://github.com/inematds/jogador-2. Explica con palabras sencillas qué hace el kit, qué necesito tener y cuánto cuesta. No instales nada, no crees ninguna cuenta ni gastes nada hasta que te dé el sí.
+Lee el README, el PLAYBOOK y la carpeta roteiro del repositorio https://github.com/linnoff88-dev/arckhe-jogador-2. Explica con palabras sencillas qué hace el kit, qué necesito tener y cuánto cuesta. No instales nada, no crees ninguna cuenta ni gastes nada hasta que te dé el sí.
 
 Mi historia: (escribe aquí, en una o dos frases)
 Al final, la persona debe sentir: (escribe aquí)
@@ -89,14 +89,14 @@ H3 falló tres veces con esa escena, sin cobrar.
 - Una clave de [Agnes](https://agnes-ai.com) **o** créditos en [Magnific](https://magnific.com), para los clips.
 - Claude Code, solo si usas Magnific. Entra por el conector (MCP) `https://mcp.magnific.com`, sin clave.
 - Una clave de [Kie](https://kie.ai), para la música en Suno.
-- Un transcriptor que indique el tiempo de cada palabra. Usamos [inemavox](https://github.com/inematds/inemavox), que ejecuta
+- Un transcriptor que indique el tiempo de cada palabra. Usamos [inemavox](https://github.com/linnoff88-dev/inemavox), que ejecuta
   Whisper en tu equipo.
 - Probado en Linux el 22/12/2026. El montaje no requiere tarjeta gráfica.
 
 ### Descargar y preparar
 
 ```bash
-git clone https://github.com/inematds/jogador-2.git
+git clone https://github.com/linnoff88-dev/arckhe-jogador-2.git
 cd jogador-2
 python3 -m venv .venv && . .venv/bin/activate
 pip install numpy opencv-python-headless pillow
@@ -198,7 +198,7 @@ Los pasos 3, 4 y 5 usan una lista de instrucciones. El formato y las instruccion
 ## Licencia
 
 - **Código** (`kit/`, `roteiro/*.py`): licencia [MIT](LICENSE).
-- **Película, imágenes, letras y música:** pertenecen a INEMA.CLUB y quedan fuera de la licencia MIT.
+- **Película, imágenes, letras y música:** pertenecen a ARCKHÉ AI y quedan fuera de la licencia MIT.
 - **Fuente Jersey 10:** licencia OFL, en [`kit/fontes/OFL-Jersey10.txt`](kit/fontes/OFL-Jersey10.txt).
 
-Un proyecto de [INEMA.CLUB](https://inema.club).
+Un proyecto de [ARCKHÉ AI](https://arckhe).

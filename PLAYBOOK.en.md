@@ -1,6 +1,6 @@
 # PLAYBOOK: from an empty folder to your finished film
 
-Illustrated overview: https://inematds.github.io/jogador-2/guia/en/ · Technical manual: [README.en.md](README.en.md)
+Illustrated overview: https://linnoff88-dev.github.io/arckhe-jogador-2/guia/en/ · Technical manual: [README.en.md](README.en.md)
 
 ## 1. What you'll build
 
@@ -65,7 +65,7 @@ Who does the work? 🧠 You, with AI · ⚙️ Script · 🤖 Generative AI (use
 ### Step 1. Download the kit and set up Python (⚙️) ✅
 
 ```bash
-git clone https://github.com/inematds/jogador-2.git && cd jogador-2
+git clone https://github.com/linnoff88-dev/arckhe-jogador-2.git && cd jogador-2
 python3 -m venv .venv && . .venv/bin/activate
 pip install numpy opencv-python-headless pillow
 export JOGADOR2_SAIDA=$PWD/output
@@ -275,12 +275,12 @@ that name in the cut’s `musica` field, for example `pai/pai-2.mp3`.
 ### Step 9. Find the timestamp for each lyric line (⚙️)
 
 Use a transcription tool that writes `words.json`, a list of `{"word", "start", "end"}`. We used
-[inemavox](https://github.com/inematds/inemavox), a separate project with its own Python environment (a `venv` folder set up from
+[inemavox](https://github.com/linnoff88-dev/inemavox), a separate project with its own Python environment (a `venv` folder set up from
 its `requirements.txt`). Ask your AI to install and test it. We didn’t repeat the setup for this manual, and any
 transcription tool that provides word-level timestamps will work. Once it’s ready, open a second terminal in the inemavox folder. Replace `/caminho` with the path to the folder that contains `jogador-2`:
 
 ```bash
-venv/bin/python transcrever_v1.py --in /caminho/jogador-2/output/musica/pai/pai-2.mp3 --outdir /caminho/jogador-2/output/musica/pai/versos --src pt --whisper-model large-v3 --words
+venv/bin/python transcrever_v1.py --in /caminho/arckhe-jogador-2/output/musica/pai/pai-2.mp3 --outdir /caminho/arckhe-jogador-2/output/musica/pai/versos --src pt --whisper-model large-v3 --words
 ```
 
 Back in the `jogador-2` terminal:

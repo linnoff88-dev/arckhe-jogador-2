@@ -1,6 +1,6 @@
 # Jogador 2
 
-[![Jogador 2: Direct your own Christmas film with AI](guia/assets/banner-en.jpg)](https://inematds.github.io/jogador-2/guia/en/)
+[![Jogador 2: Direct your own Christmas film with AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-jogador-2/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Codex subscription and accounts with the video and music generators.
 
 ## 📖 User guide
 
-The full guide includes images for each step and a comparison of the generators. **https://inematds.github.io/jogador-2/guia/en/**
+The full guide includes images for each step and a comparison of the generators. **https://linnoff88-dev.github.io/arckhe-jogador-2/guia/en/**
 
 - Build from scratch, from an empty folder to a finished film: [PLAYBOOK.en.md](PLAYBOOK.en.md)
 - The script for our film: [roteiro/ROTEIRO.md](roteiro/ROTEIRO.md) (in Portuguese)
@@ -25,7 +25,7 @@ The full guide includes images for each step and a comparison of the generators.
 Open Claude Code or Codex in a folder of your own and paste the text below. Just fill in your story.
 
 ```text
-Read the repository at https://github.com/inematds/jogador-2, including the README, the PLAYBOOK, and the roteiro folder. Explain in plain language what the kit does, what I need, and how much it costs. Wait for my approval before installing anything, creating an account, or spending money.
+Read the repository at https://github.com/linnoff88-dev/arckhe-jogador-2, including the README, the PLAYBOOK, and the roteiro folder. Explain in plain language what the kit does, what I need, and how much it costs. Wait for my approval before installing anything, creating an account, or spending money.
 
 My story: (write it here in one or two sentences)
 By the end, the viewer should feel: (write it here)
@@ -88,14 +88,14 @@ In Magnific, MiniMax H3 generated 19 scenes (11,440 credits). Seedance 2.6 Pro g
 - An [Agnes](https://agnes-ai.com) key **or** [Magnific](https://magnific.com) credits for the clips.
 - Claude Code, required only if you use Magnific. It connects through the MCP connector at `https://mcp.magnific.com` without a key.
 - A [Kie](https://kie.ai) key for the music in Suno.
-- A transcription tool that provides word-level timestamps. We use [inemavox](https://github.com/inematds/inemavox), which runs
+- A transcription tool that provides word-level timestamps. We use [inemavox](https://github.com/linnoff88-dev/inemavox), which runs
   Whisper locally.
 - Tested on Linux on December 22, 2026. Assembling the video requires no GPU.
 
 ### Download and set up
 
 ```bash
-git clone https://github.com/inematds/jogador-2.git
+git clone https://github.com/linnoff88-dev/arckhe-jogador-2.git
 cd jogador-2
 python3 -m venv .venv && . .venv/bin/activate
 pip install numpy opencv-python-headless pillow
@@ -199,7 +199,7 @@ Steps 3, 4, and 5 use a list of prompts. The format and the actual prompts are i
 ## License
 
 - **Code** (`kit/`, `roteiro/*.py`): [MIT](LICENSE) license.
-- **Film, images, lyrics, and music:** owned by INEMA.CLUB and excluded from the MIT license.
+- **Film, images, lyrics, and music:** owned by ARCKHÉ AI and excluded from the MIT license.
 - **Jersey 10 font:** OFL license, available in [`kit/fontes/OFL-Jersey10.txt`](kit/fontes/OFL-Jersey10.txt).
 
-A project by [INEMA.CLUB](https://inema.club).
+A project by [ARCKHÉ AI](https://arckhe).

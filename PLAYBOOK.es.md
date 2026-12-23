@@ -1,6 +1,6 @@
 # PLAYBOOK: de una carpeta vacía a tu película lista
 
-Guía (qué es, con imágenes): https://inematds.github.io/jogador-2/guia/es/ · Manual técnico: [README.es.md](README.es.md)
+Guía (qué es, con imágenes): https://linnoff88-dev.github.io/arckhe-jogador-2/guia/es/ · Manual técnico: [README.es.md](README.es.md)
 
 ## 1. Qué vas a crear
 
@@ -65,7 +65,7 @@ Quién lo hace: 🧠 tú, con la IA · ⚙️ script · 🤖 IA generadora (cons
 ### Paso 1. Descarga el kit y prepara Python (⚙️) ✅
 
 ```bash
-git clone https://github.com/inematds/jogador-2.git && cd jogador-2
+git clone https://github.com/linnoff88-dev/arckhe-jogador-2.git && cd jogador-2
 python3 -m venv .venv && . .venv/bin/activate
 pip install numpy opencv-python-headless pillow
 export JOGADOR2_SAIDA=$PWD/output
@@ -275,12 +275,12 @@ ese nombre en el campo `musica` del corte, por ejemplo `pai/pai-2.mp3`.
 ### Paso 9. Medir el segundo de cada verso (⚙️)
 
 Usa un transcriptor que guarde `words.json`, una lista de `{"word", "start", "end"}`. Usamos
-[inemavox](https://github.com/inematds/inemavox), que es otro proyecto con su propio entorno de Python (carpeta `venv`, creada a partir de su
+[inemavox](https://github.com/linnoff88-dev/inemavox), que es otro proyecto con su propio entorno de Python (carpeta `venv`, creada a partir de su
 `requirements.txt`). Pídele a tu IA que lo instale y lo pruebe: la instalación no se repitió para este manual y sirve cualquier
 transcriptor que indique el tiempo de cada palabra. Una vez que esté listo, abre otra terminal en la carpeta de inemavox. Reemplaza `/caminho` por la carpeta donde está `jogador-2`:
 
 ```bash
-venv/bin/python transcrever_v1.py --in /caminho/jogador-2/output/musica/pai/pai-2.mp3 --outdir /caminho/jogador-2/output/musica/pai/versos --src pt --whisper-model large-v3 --words
+venv/bin/python transcrever_v1.py --in /caminho/arckhe-jogador-2/output/musica/pai/pai-2.mp3 --outdir /caminho/arckhe-jogador-2/output/musica/pai/versos --src pt --whisper-model large-v3 --words
 ```
 
 De vuelta en la terminal de `jogador-2`:
